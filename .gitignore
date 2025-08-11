@@ -1,0 +1,4 @@
+/.venv
+/posts.db
+/posts.sql
+/__pycache__
